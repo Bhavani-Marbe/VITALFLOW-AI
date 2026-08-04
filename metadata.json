@@ -1,0 +1,6 @@
+{
+  "name": "VitalFlow AI",
+  "description": "AI-Powered Healthcare & Patient Monitoring Platform with health tracking, medical record analysis, vitals monitoring, appointment scheduling, and role-based access for Patients, Doctors, and Hospital Admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
